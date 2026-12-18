@@ -100,7 +100,7 @@ Library
                         Trustworthy
                         TupleSections
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        transformers >= 0.2 && < 0.7
                ,        unliftio-core >= 0.1.1 && < 0.3
 
@@ -120,7 +120,7 @@ Library conduit
                         ScopedTypeVariables
                         Trustworthy
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan
                ,        conduit >= 1.2 && < 1.4
                ,        resourcet >= 1.1 && < 1.4
@@ -141,7 +141,7 @@ Library pipes
                         Safe
                         ScopedTypeVariables
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan
                ,        pipes >= 4.1.6 && < 4.4
                ,        pipes-safe >= 2.3.1 && < 2.4
@@ -155,12 +155,12 @@ Library test
   Other-Extensions:     ScopedTypeVariables
                         Trustworthy
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        async >= 2.1 && < 2.3
                ,        broadcast-chan
                ,        clock >= 0.7 && < 0.9
                ,        containers >= 0.4 && < 0.9
-               ,        optparse-applicative >= 0.12 && < 0.19
+               ,        optparse-applicative >= 0.12 && < 0.20
                ,        paramtree >= 0.1.1 && < 0.2
                ,        stm >= 2.4 && < 2.6
                ,        tagged == 0.8.*
@@ -177,7 +177,7 @@ Common basic
   Default-Language:     Haskell2010
   GHC-Options:          -Wall -Wno-unused-do-bind
   Hs-Source-Dirs:       tests
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan
                ,        broadcast-chan:test
                ,        foldl >= 1.4 && < 1.5
@@ -199,7 +199,7 @@ Common parallel-io
   Default-Language:     Haskell2010
   GHC-Options:          -Wall -O2 -Wno-unused-do-bind
   Hs-Source-Dirs:       tests
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan
                ,        broadcast-chan:test
                ,        containers >= 0.4 && < 0.9
@@ -222,7 +222,7 @@ Test-Suite conduit-test
   GHC-Options:          -Wall -Wno-unused-do-bind -threaded -with-rtsopts=-qg
   Hs-Source-Dirs:       tests
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan:conduit
                ,        broadcast-chan:test
                ,        containers >= 0.4 && < 0.9
@@ -234,7 +234,7 @@ Test-Suite pipes-test
   Main-Is:              PipeTest.hs
   GHC-Options:          -Wall -Wno-unused-do-bind -threaded -with-rtsopts=-qg
   Hs-Source-Dirs:       tests
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan:pipes
                ,        broadcast-chan:test
                ,        containers >= 0.4 && < 0.9
@@ -253,7 +253,7 @@ Common concurrent-benchmarks
 
   Other-Extensions:     BangPatterns
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        async >= 2.0 && < 2.3
                ,        criterion >= 1.2 && < 1.7
                ,        deepseq >= 1.1 && < 1.6
@@ -291,7 +291,7 @@ Benchmark utilities
     GHC-Options:        -threaded -with-rtsopts=-qg
   Hs-Source-Dirs:       benchmarks
 
-  Build-Depends:        base >= 4.8 && < 4.22
+  Build-Depends:        base >= 4.8 && < 4.23
                ,        broadcast-chan
 
 Source-Repository head
